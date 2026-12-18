@@ -14,7 +14,45 @@ A lightweight, retro-styled web directory and quick-reference utility for Pokém
 * **Built-in Quick References:** Custom internal rule cheat-sheets for **Special Conditions** and **Turn Actions**.
 * **Mobile-Friendly QR Sharing:** Built-in modal generator to easily share the hub with local opponents or league members via QR code.
 * **Retro Game Boy Aesthetic:** Pixel-art UI styling complete with pixel borders, scanline overlays, and retro typography.
-  
+
+---
+
+## Local development
+
+This project uses Vite as a lightweight development server and production build tool. The site remains plain HTML, CSS, and JavaScript.
+
+Requirements: Node.js 22 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal.
+
+Create a production build with:
+
+```sh
+npm run build
+npm run preview
+```
+
+The production-ready site is generated in `dist/`.
+
+### GitHub Pages deployment
+
+The GitHub Actions workflow in `.github/workflows/pages.yml` builds the site and deploys the `dist/` directory using the official GitHub Pages artifact and deployment actions.
+
+After merging the workflow, open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+
+The Vite base path defaults to `/pokemon-tcg-resources-v2/` for this repository's project site. To build for a different repository path or a root/custom domain, set `VITE_BASE_PATH`:
+
+```sh
+VITE_BASE_PATH=/your-repository-name/ npm run build
+```
+
+Use `VITE_BASE_PATH=/` for a root/custom-domain deployment. No application source files need to change when the deployment path changes.
+
 ---
 
 ## Tools Used
@@ -24,8 +62,7 @@ A lightweight, retro-styled web directory and quick-reference utility for Pokém
 
 ### Why Use AI to Code this Site?
 
-Most of the code for this site was written by my AI coding buddies. Any of the words, selected sites, or other tools are here because of my creative direction and vision for this site. The point of this site is to share community-based tools with the PTCG community quickly and easily. I chose to leverage AI to put this resource together quickly (this is a passion project that I'm working on in my spare time).
-
+Most of the code for this site was written by my AI coding buddies. Any of the words, selected sites, or other tools are here because of my creative direction and vision for this site. The point of this site is to share community-based tools for the PTCG community quickly and easily. I chose to leverage AI to put this resource together quickly (this is a passion project that I'm working on in my spare time).
 
 ---
 
